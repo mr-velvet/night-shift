@@ -1,0 +1,12 @@
+{
+  "name": "night-shift",
+  "version": "0.1.0",
+  "description": "Long-running agent work that survives the session: objective, handoff log, OS-scheduled alarm clock and detached jobs. A Claude Code plugin and a zero-dependency CLI.",
+  "bin": { "night-shift": "bin/night-shift.js" },
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Emmanuel de Castro (https://github.com/mr-velvet)",
+  "repository": { "type": "git", "url": "https://github.com/mr-velvet/night-shift.git" },
+  "keywords": ["claude-code", "agents", "long-running", "autonomous", "handoff", "scheduler", "skills"]
+}

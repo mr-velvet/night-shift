@@ -1,0 +1,14 @@
+{
+  "name": "night-shift",
+  "description": "Long-running agent work that survives the session.",
+  "owner": { "name": "Emmanuel de Castro", "url": "https://github.com/mr-velvet" },
+  "plugins": [
+    {
+      "name": "night-shift",
+      "source": "./",
+      "description": "An objective, a handoff log, an alarm clock run by your OS scheduler, and detached jobs that wake the next session when they finish.",
+      "version": "0.1.0",
+      "license": "MIT"
+    }
+  ]
+}

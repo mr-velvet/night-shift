@@ -1,0 +1,10 @@
+{
+  "name": "night-shift",
+  "version": "0.1.0",
+  "description": "Long-running agent work that survives the session. An objective, a handoff log, an alarm clock run by your OS scheduler, and detached jobs that wake the next session when they finish.",
+  "author": { "name": "Emmanuel de Castro", "url": "https://github.com/mr-velvet" },
+  "homepage": "https://github.com/mr-velvet/night-shift",
+  "repository": "https://github.com/mr-velvet/night-shift",
+  "license": "MIT",
+  "keywords": ["long-running", "autonomous", "agents", "handoff", "scheduler", "cron", "background-jobs", "claude-code", "skills"]
+}

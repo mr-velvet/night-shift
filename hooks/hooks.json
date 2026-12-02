@@ -1,0 +1,12 @@
+{
+  "description": "When a session starts in a folder that has OBJECTIVE.md or HANDOFF.md, prints them, the folder's alarms and its detached jobs, so the session picks up where the last one stopped. Prints nothing anywhere else.",
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/bin/night-shift.js\" brief", "timeout": 15 }
+        ]
+      }
+    ]
+  }
+}
